@@ -8,7 +8,7 @@ Supports C and C++ projects using gcc and/or clang. The only dependency
 required is GNU Make of at least v3.82.
 
 See the `nrmake-example repository
-<https://gitlab.com/btmcg/nrmake-example.git>`_ for an example of how to
+<https://github.com/btmcg/nrmake-example.git>`_ for an example of how to
 use this build system.
 
 For each "module" (i.e.,executable, static lib, shared lib) you want to
@@ -38,7 +38,7 @@ submodule. From your project's root directory, do the following:
 
 .. code-block::
 
-    git submodule add -- https://gitlab.com/btmcg/nrmake.git
+    git submodule add -- https://github.com/btmcg/nrmake.git
     cd nrmake
     git checkout v2.2.1
     cd ..
@@ -47,7 +47,7 @@ submodule. From your project's root directory, do the following:
 Then add ``Module.mk`` files to the directory of each executable or
 library you would like to build. See the example one-line file cited
 above or use `nrmake-example
-<https://gitlab.com/btmcg/nrmake-example.git>`_ as an example. A
+<https://github.com/btmcg/nrmake-example.git>`_ as an example. A
 description of all supported variables are listed in
 ``nrmake/module_example.mk``.
 
